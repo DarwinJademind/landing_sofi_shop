@@ -108,11 +108,7 @@
              '<div class="hero__glow" aria-hidden="true"></div>' +
              '<div class="container hero__inner">' +
                '<div class="hero__copy">' +
-                 '<picture class="hero__logo"' + reveal(0) + '>' +
-                   webpSource(data.site.logo.webp) +
-                   '<img src="' + esc(data.site.logo.src) + '" alt="' +
-                     esc(data.site.logo.alt) + '" fetchpriority="high" decoding="async">' +
-                 '</picture>' +
+                 '<p class="hero__mark"' + reveal(0) + '>' + esc(data.site.brand) + '</p>' +
                  '<p class="eyebrow"' + reveal(1) + '>' + esc(hero.eyebrow) + '</p>' +
                  '<h1 class="hero__title"' + reveal(2) + '>' + esc(hero.title) +
                    '<em>' + esc(hero.titleEm) + '</em></h1>' +

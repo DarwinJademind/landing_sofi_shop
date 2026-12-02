@@ -1,19 +1,15 @@
 {
   "site": {
-    "brand": "SMH Store",
+    "brand": "Sofi Shop",
     "tagline": "Básicos que combinan con todo.",
-    "logo": {
-      "src": "./assets/img/logo.png",
-      "alt": "SMH Store"
-    },
     "year": 2026
   },
   "whatsapp": {
-    "number": "573019809507",
-    "display": "301 980 9507",
+    "number": "573116927101",
+    "display": "311 692 7101",
     "greeting": "¡Hola! 👋 Vengo de la página web y quiero información sobre:",
     "closing": "¿Me confirman precio, tallas y disponibilidad?",
-    "fallbackProduct": "los productos de SMH Store"
+    "fallbackProduct": "los productos de Sofi Shop"
   },
   "nav": {
     "links": [
@@ -401,7 +397,7 @@
         "title": "Contacto",
         "links": [
           {
-            "label": "WhatsApp 301 980 9507",
+            "label": "WhatsApp 311 692 7101",
             "whatsapp": true
           }
         ],
@@ -412,7 +408,7 @@
       }
     ],
     "legal": [
-      "© {year} SMH Store Todos los derechos reservados."
+      "© {year} Sofi Shop Todos los derechos reservados."
     ]
   },
   "fab": {
